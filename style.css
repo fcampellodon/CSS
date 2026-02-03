@@ -1,0 +1,21 @@
+* {
+    box-sizing: border-box;
+}
+
+
+
+.box{
+    width: 100px;
+    height: 100px;
+    background: rgb(0, 255, 13);
+    padding: 20px;
+
+}
+.box1{
+    width: 100px;
+    height: 100px;
+    background: rgb(255, 0, 119);
+    color: blueviolet;
+
+   
+}
